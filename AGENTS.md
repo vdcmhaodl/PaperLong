@@ -13,9 +13,9 @@ Quy tắc **bắt buộc** cho mọi AI agent làm việc trong repo này. Vi ph
 
 ## 2. Thông tin repo
 
-**PaperLong** — ứng dụng web giúp sinh viên ngành máy tính hiểu paper theo từng phần, mỗi ý tóm tắt đều dẫn về đoạn gốc. Đồ án môn Introduction to Software Engineering (HCMUS). Phạm vi, tính năng và tiêu chí đánh giá xem [README.md](./README.md).
+**PaperLong** — ứng dụng web giúp sinh viên ngành máy tính hiểu paper theo từng phần, mỗi ý tóm tắt đều dẫn về đoạn gốc. Phạm vi, tính năng và tiêu chí đánh giá xem [README.md](./README.md).
 
-**Trạng thái: đang lên kế hoạch (PA0), chưa có code.** Công nghệ dưới đây là dự kiến, **chưa chốt**. Agent không tự khởi tạo project hay cài thư viện khi chưa có spec được duyệt (mục 4).
+**Trạng thái: đang lên kế hoạch, chưa có code.** Công nghệ dưới đây là dự kiến, **chưa chốt**. Agent không tự khởi tạo project hay cài thư viện khi chưa có spec được duyệt (mục 4).
 
 | Thành phần | Công nghệ dự kiến | Version |
 | --- | --- | --- |
@@ -27,10 +27,10 @@ Quy tắc **bắt buộc** cho mọi AI agent làm việc trong repo này. Vi ph
 
 | Thành viên | Phụ trách chính |
 | --- | --- |
-| Nhân | Backend, CI, merge code |
-| Khoa | Thiết kế giao diện, frontend |
-| Hào | AI: tách cấu trúc paper; tài liệu yêu cầu |
-| Đạt | AI: tóm tắt, dẫn nguồn, kiểm thử và đánh giá |
+| Hào | Team lead; phần RAG cốt lõi: tách cấu trúc paper, chia đoạn, truy vấn |
+| Đạt | Tìm hiểu RAG cùng Hào; tóm tắt, dẫn nguồn, kiểm thử và đánh giá |
+| Nhân | Backend của app (cùng Khoa), CI, merge code; tài liệu yêu cầu |
+| Khoa | Frontend của app (cùng Nhân), thiết kế giao diện |
 
 - Khi chốt, đổi hoặc thêm công nghệ: **cập nhật bảng trên trong cùng commit**. Nếu README cũng bị ảnh hưởng thì sửa luôn README.
 - Khi đã có code: bổ sung vào mục này cấu trúc thư mục và các lệnh chạy, build, lint, kiểm tra kiểu. Không ghi lệnh chưa chạy thử.
@@ -102,10 +102,3 @@ Dùng [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0
 - Khi đề xuất: trình bày **đầy đủ kịch bản test** (phạm vi, test case, dữ liệu, kết quả mong đợi, công cụ) và chờ duyệt, rồi mới viết và chạy.
 - **Cấm** tạo file test riêng lẻ cho từng tính năng vừa viết. Test được thiết kế thành bộ kịch bản tổng thể.
 - Sau khi code, chạy các lệnh kiểm tra ghi ở mục 2. Báo đúng kết quả; lệnh nào lỗi hoặc chưa chạy thì nói rõ.
-
-## 9. Khai báo việc dùng AI
-
-- Môn học bắt buộc khai báo việc dùng AI. Không ghi AI vào commit **không có nghĩa** là được giấu việc dùng AI: nơi khai báo là **AI Usage Log** trong tài liệu của từng PA.
-- Sau mỗi phần việc đáng kể, agent đưa cho người dùng một dòng để chép vào log: người dùng, công cụ, việc đã làm.
-- Cột "How the output was verified and changed" do thành viên tự điền. Agent không viết thay và không khẳng định nhóm đã kiểm tra điều gì.
-- Người nộp phải hiểu và chịu trách nhiệm về phần có AI hỗ trợ, nên agent phải giải thích được mọi thay đổi khi được hỏi.
