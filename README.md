@@ -2,9 +2,7 @@
 
 A web app that helps computer science students understand a research paper section by section, with every summary point linked to its source passage.
 
-Course project for Introduction to Software Engineering, HCMUS.
-
-> **Status:** planning (PA0). There is no code yet.
+> **Status:** planning. There is no code yet.
 
 ## Planned features
 
@@ -38,10 +36,10 @@ Later, if time allows: evidence links between sections, questions about a paper,
 
 | Member | Main area |
 |---|---|
-| Nhân | Backend, CI |
-| Khoa | Interface design, frontend |
-| Hào | AI: paper parsing |
-| Đạt | AI: summaries and evaluation |
+| Hào | Team lead, core RAG (paper parsing, chunking, retrieval) |
+| Đạt | RAG research with Hào, summaries, source links, evaluation |
+| Nhân | App backend with Khoa, CI, requirements |
+| Khoa | App frontend with Nhân, interface design |
 
 ## Working rules
 
